@@ -1,4 +1,0 @@
-#!/usr/bin/env lua
-for m = 1, 3000 do
-print(" ")
-end
